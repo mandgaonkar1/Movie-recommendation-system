@@ -1,0 +1,10 @@
+.venv/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+
+data/credits.csv
+data/ratings.csv
+
+model/movies.pkl
+model/similarity.pkl
